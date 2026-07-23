@@ -1,0 +1,14 @@
+# Project-local ignores. The monorepo root .gitignore already covers
+# data/, *.csv, .DS_Store, and .venv/ — these are the additions it doesn't.
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
