@@ -12,3 +12,6 @@ models/*
 # Python
 __pycache__/
 *.py[cod]
+
+# CatBoost training logs
+catboost_info/
